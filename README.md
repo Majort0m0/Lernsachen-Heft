@@ -2,9 +2,9 @@
 
 **Mein digitales Heft** – ein besonders einfach zu bedienender Notizblock für Schülerinnen und Schüler, auch für Schreibanfänger in der Grundschule und für die Förderschule. Optimiert für das iPad im Querformat, mit oder ohne Bildschirmtastatur.
 
-**📱 Als App für das iPad:** Lernsachen-Heft gibt es auch im App Store – Hefte sicher in der App, als eigene Heft-Datei (.lernheft) per AirDrop, Mail oder Dateien-App weitergeben, Fotos freistellen und alle neuen Funktionen. Hefte aus der App öffnet auch die kostenlose Web-Fassung.
+**📱 Als App für das iPad:** Lernsachen-Heft gibt es auch im App Store, dort mit viel mehr Funktionen – die unendliche Seite, Dokumentenkamera, Video Studio und eigene Videos im Heft, gemalte Figuren, die sich bewegen, Handschrift in Text umwandeln, Klassenordner zum Austeilen und Einsammeln und deine Hefte auf allen Geräten über iCloud. Hefte aus der App öffnet auch die kostenlose Web-Fassung.
 
-<a href="https://apps.apple.com/app/lernsachen-heft/id6836383552"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/de-de" alt="Laden im App Store" height="48"></a>
+<a href="https://apps.apple.com/de/app/lernsachen-heft/id6836383552"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/de-de" alt="Laden im App Store" height="48"></a>
 
 **▶ Direkt im Browser starten (kostenlos):** https://majort0m0.github.io/Lernsachen-Heft/
 
@@ -157,7 +157,7 @@ Diese Anleitung steht auch in der App unter „?“ → „Anleitung“ – dort
 - **Wie ändere ich Farben und Rahmen einer Seite?** Unten rechts „Seite“ → „Design“ oder „Rahmen“ – mit einem Knopf auch für alle Seiten. → [Design, Rahmen und Einstellungen](#design-rahmen-und-einstellungen)
 - **Wie ordne ich meine Hefte?** „Neuer Ordner“ auf der Startseite – oder ein Heft auf ein anderes ziehen und kurz halten, dann entsteht ein Ordner mit beiden. → [Ordner](#ordner)
 - **Wie finde ich Vorlagen zu meinem Lehrplan?** Im Kapitel „Lehrplanbezüge“ stehen zu jedem Fach und Lernbereich passende Vorlagen – Deutsch, Mathematik, Sachunterricht, Fachunterricht, Berufsschulstufe, entwicklungsbezogene Kompetenzen, Medienbildung. → [So nutzt du die Lehrplanbezüge](#so-nutzt-du-die-lehrplanbezüge)
-- **Wie bekomme ich Lernsachen-Heft als App für das iPad?** Im App Store: apps.apple.com/app/lernsachen-heft/id6836383552. Hefte aus der App (.lernheft) öffnest du auch hier – mit „Heft, ePub oder PDF öffnen“. → [Speichern und teilen](#speichern-und-teilen-1)
+- **Wie bekomme ich Lernsachen-Heft als App für das iPad?** Im App Store: apps.apple.com/de/app/lernsachen-heft/id6836383552. Hefte aus der App (.lernheft) öffnest du auch hier – mit „Heft, ePub oder PDF öffnen“. → [Speichern und teilen](#speichern-und-teilen-1)
 - **Wie gebe ich Kindern eine einfache Oberfläche?** Die Adresse mit **?mode=simple** öffnen: nur ein Heft, einfache Vorlagen, Übungen lassen sich spielen, aber nicht verändern. → [Einfacher Modus für Schülerinnen und Schüler](#einfacher-modus-für-schülerinnen-und-schüler)
 
 ## Hefte und Seiten
@@ -298,7 +298,7 @@ Die Maße gelten für die ausgedruckte Seite (A4).
 
 ### Farbeimer
 
-Mit dem Farbeimer malst du Flächen aus: Tippen setzt einen kleinen Klecks. Drückst du und ziehst vom Startpunkt weg, breitet sich die Farbe langsam aus – je weiter du ziehst, desto weiter, bis die Fläche voll ist; ziehst du zurück, wird sie wieder kleiner. Die Farbe bleibt innerhalb von Linien, Bildern, Stickern und Ausmalbildern (die Linien der Vorlage zählen nicht), und je weiter du ziehst, desto eher gelten kleine Lücken in einer Linie als geschlossen. Auch spitze Ecken – etwa die Spitze eines Herzens – werden ganz gefüllt. Eine Füllung reicht höchstens etwa eine halbe Seite weit. Füllst du eine Fläche noch einmal, bekommt sie die neue Farbe; der Radierer löscht eine Füllung. Ist die Fläche nur von deinen gezeichneten Linien umrandet, gehört die Farbe zu dieser Zeichnung: Verschiebst, drehst oder vergrößerst du die Zeichnung, kommt die Farbe mit. Malst du eine PDF-Seite, ein Bild oder bis zum Seitenrand aus, bleibt die Farbe an ihrem Platz.
+Mit dem Farbeimer malst du Flächen aus: Tippen setzt einen kleinen Klecks. Drückst du und ziehst vom Startpunkt weg, breitet sich die Farbe aus – erst sanft um den Startpunkt herum, dann immer schneller. Sie folgt dabei der Form, auch um Ecken und durch schmale Stellen. Je weiter du ziehst, desto mehr ähnliche Farben nimmt sie mit, zum Beispiel schattierte oder körnige Flächen; ziehst du zurück, wird sie wieder kleiner. Die Farbe bleibt innerhalb von Linien, Bildern, Stickern und Ausmalbildern (die Linien der Vorlage zählen nicht), und kleine Lücken in einer Linie gelten als geschlossen. Läuft die Farbe durch eine größere Lücke hinaus, zieh ein Stück zurück. Auch spitze Ecken – etwa die Spitze eines Herzens – werden ganz gefüllt. Eine Füllung reicht höchstens etwa eine halbe Seite weit. Füllst du eine Fläche noch einmal, bekommt sie die neue Farbe; der Radierer löscht eine Füllung. Ist die Fläche nur von deinen gezeichneten Linien umrandet, gehört die Farbe zu dieser Zeichnung: Verschiebst, drehst oder vergrößerst du die Zeichnung, kommt die Farbe mit. Malst du eine PDF-Seite, ein Bild oder bis zum Seitenrand aus, bleibt die Farbe an ihrem Platz.
 
 ### Schere
 
@@ -724,7 +724,7 @@ Lernsachen-Heft sichert dein Heft automatisch auf diesem Gerät. Mit „Speicher
 
 Ein Heft mit nur einer Seite bekommt dabei eine leere zweite Seite. Als **SCORM-Paket** (ZIP-Datei) lädst du das Heft in Moodle oder mebis hoch (Aktivität „Lernpaket“): Das Lernsystem merkt sich die Seite und den Bearbeitungsstand jeder Übung – beim nächsten Öffnen geht es genau dort weiter. Als Bewertung bekommt das Lernsystem den Durchschnitt der Übungen (das beste Ergebnis jeder Übung, noch nicht fertige zählen 0); fertig ist das Heft, wenn jede Übung ein Ergebnis hat. „Andere Seiten …“ im Speichern-Dialog ändert die Auswahl. Am Dateinamen erkennst du Hefte: „Mein Heft (Heft).html“, „(Heft zum Weiterarbeiten)“, „(Heft zum Weiterarbeiten, kompakt)“, „(Heft, SCORM)“. Dateien aus Quizsachen, Schiebesachen und Textsachen tragen deren Namen in Klammern – sie fügst du über „+ Seite“ → „Seiten aus einer Datei …“ in ein Heft ein.
 
-Auf dem iPad gibt es Lernsachen-Heft auch als **App im App Store** (apps.apple.com/app/lernsachen-heft/id6836383552): Die App bewahrt deine Hefte in der App auf, gibt sie als eigene Heft-Datei (.lernheft) weiter – per AirDrop, Mail oder die Dateien-App –, stellt Fotos frei und bekommt alle neuen Funktionen. Eine Heft-Datei aus der App öffnest du hier mit „Heft, ePub oder PDF öffnen“. Was es nur in der App gibt, zeigt diese Fassung als Kästchen – beim Speichern bleibt es erhalten.
+Auf dem iPad gibt es Lernsachen-Heft auch als **App im App Store** (apps.apple.com/de/app/lernsachen-heft/id6836383552): Die App bewahrt deine Hefte in der App auf, gibt sie als eigene Heft-Datei (.lernheft) weiter – per AirDrop, Mail oder die Dateien-App –, gleicht sie über iCloud zwischen deinen Geräten ab und bekommt alle neuen Funktionen. Nur in der App gibt es zum Beispiel die unendliche Seite, die Dokumentenkamera, das Video Studio und eigene Videos im Heft, gemalte Figuren, die sich bewegen, das Umwandeln von Handschrift in Text, den Klassenordner zum Austeilen und Einsammeln und das Freistellen von Fotos. Eine Heft-Datei aus der App öffnest du hier mit „Heft, ePub oder PDF öffnen“. Was es nur in der App gibt, zeigt diese Fassung als Kästchen – beim Speichern bleibt es erhalten.
 
 ## Tastatur, iPad und einfacher Modus
 
